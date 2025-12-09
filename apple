@@ -1,1 +1,8 @@
+<<<<<<< HEAD
 This line is from data2 branch
+=======
+This is my 3rd file in main branch
+
+this line is added by data branch
+
+>>>>>>> data
